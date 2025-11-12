@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>معرض السيارات الفاخر — Luxury Showroom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">LC</div>
+        <div>
+          <div class="brand-name">Luxury Showroom</div>
+          <div class="brand-sub">معرض سيارات فاخر </div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#cars">السيارات</a></li>
+          <li><a href="#video">فيديو</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#contact">حجز تجربة</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">احجز الآن</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="badge">إصدار محدود</div>
+        <h1 class="title">استكشف أرقى سيارات العالم — تجربة قيادة فاخرة</h1>
+        <p>معرض سيارات فخمة مع معرض صور متحرك، فيديو عرض، ونموذج حجز تجربة قيادة.</p>
+        <div class="actions">
+          <a class="cta" href="#cars">عرض السيارات</a>
+          <button class="btn" id="openCatalog">تحميل الكاتالوج</button>
+        </div>
+        <div class="stats">
+          <div class="stat-number">25+</div>
+          <div class="stat-text">موديلات متاحة</div>
+        </div>
+      </div>
+      <div>
+        <div class="hero-visual card">
+          <img src="images/car8.png" alt="Luxury car">
+        </div>
+        <div class="slider">
+          <div class="slides" id="slides">
+            <div class="slide"><img src="images/car4.png" alt="Car 1"></div>
+            <div class="slide"><img src="images/car2.png" alt="Car 2"></div>
+            <div class="slide"><img src="images/car3.png" alt="Car 3"></div>
+          </div>
+          <div class="slider-controls">
+            <button class="ctrl" id="prev">&larr;</button>
+            <button class="ctrl" id="next">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cars -->
+    <section id="cars">
+      <div class="section-title">
+        <h2>أحدث الموديلات</h2>
+        <div>اختر موديلك الفاخر</div>
+      </div>
+      <div class="cars">
+        <div class="card">
+          <img class="car-img" src="images/car5.png" alt="GT-R Supreme">
+          <div class="car-meta">
+            <h4>GT-R Supreme</h4>
+            <div class="price">$220,000</div>
+          </div>
+          <div class="specs">V8 • 640 حصان • 0-100 في 3.1s</div>
+          <div class="btns">
+            <button class="btn" onclick="openDetails('GT-R Supreme','محرك V8، أداء فائق، تصميم داخلي فاخر')">تفاصيل</button>
+            <button class="btn primary" onclick="fillForm('GT-R Supreme')">حجز تجربة</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="car-img" src="images/car6.png" alt="Elegance LX">
+          <div class="car-meta">
+            <h4>Elegance LX</h4>
+            <div class="price">$180,000</div>
+          </div>
+          <div class="specs">V6 • 450 حصان • داخلية جلد</div>
+          <div class="btns">
+            <button class="btn" onclick="openDetails('Elegance LX','تجربة فاخرة مع نظام صوتي ومقاعد تدليك')">تفاصيل</button>
+            <button class="btn primary" onclick="fillForm('Elegance LX')">حجز تجربة</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="car-img" src="images/car7.png" alt="Roadster V">
+          <div class="car-meta">
+            <h4>Roadster V</h4>
+            <div class="price">$250,000</div>
+          </div>
+          <div class="specs">TwinTurbo • 700 حصان • سقف قابل للإزالة</div>
+          <div class="btns">
+            <button class="btn" onclick="openDetails('Roadster V','أداء خارق وتصميم رشيق للطرقات السريعة')">تفاصيل</button>
+            <button class="btn primary" onclick="fillForm('Roadster V')">حجز تجربة</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video & Services -->
+    <section id="video">
+      <div class="row">
+        <div class="video card">
+          <video controls width="100%" height="260px" style="border-radius:12px">
+            <source src="images/showroom.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <aside>
+          <h3>خدماتنا</h3>
+          <div class="services">
+            <div class="service-item">
+              <div class="icon">F</div>
+              <div>
+                <strong>تمويل خاص</strong>
+                <div class="service-text">خطط تمويل بفوائد مميزة.</div>
+              </div>
+            </div>
+            <div class="service-item">
+              <div class="icon">S</div>
+              <div>
+                <strong>صيانة متقدمة</strong>
+                <div class="service-text">مركز صيانة متخصص لأرقى الموديلات.</div>
+              </div>
+            </div>
+            <div class="service-item">
+              <div class="icon">I</div>
+              <div>
+                <strong>تأمين شامل</strong>
+                <div class="service-text">باقات تأمين شاملة حسب رغبتك.</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact / Booking -->
+    <section id="contact" class="contact">
+      <h2>حجز تجربة قيادة</h2>
+      <p class="sub-text">املأ النموذج لتنسيق تجربة قيادة — هذه محاكاة فقط.</p>
+      <form id="bookingForm">
+        <div class="form-row">
+          <input class="field" id="name" placeholder="الاسم" required>
+          <input class="field" id="phone" placeholder="رقم الهاتف" required>
+        </div>
+        <input class="field" id="email" placeholder="البريد الإلكتروني" type="email" required>
+        <input class="field" id="model" placeholder="موديل (مثال: GT-R Supreme)">
+        <textarea class="field" id="notes" rows="4" placeholder="ملاحظات إضافية"></textarea>
+        <div class="form-row submit-row">
+          <button class="btn primary" type="submit">أرسل الحجز</button>
+          <div id="formStatus"></div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Modal -->
+    <div id="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 id="modalTitle"></h3>
+          <button onclick="closeModal()">✕</button>
+        </div>
+        <p id="modalBody"></p>
+        <div class="modal-footer">
+          <button class="btn" onclick="closeModal()">إغلاق</button>
+          <button class="btn primary" onclick="bookFromModal()">حجز هذه</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer">
+      <div>© 2025 Luxury Showroom — رحلة الفخامة تبدأ معنا</div>
+      <div>اكتشف، استمتع، وقيادة الأحلام بين يديك</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
